@@ -26,7 +26,7 @@ update your bookmarks and git remotes.
 - [unicorn-bci-core-recorder](https://github.com/gtec-neurotechnology/unicorn-bci-core-recorder)
 - [unicorn-bci-core-unity-bandpower-interface](https://github.com/gtec-neurotechnology/unicorn-bci-core-unity-bandpower-interface)
 - [unicorn-bci-core-labyrinth-game](https://github.com/gtec-neurotechnology/unicorn-bci-core-labyrinth-game)
-- [unicorn-bci-core-8-eeg-datasets](https://github.com/gtec-neurotechnology/unicorn-bci-core-8-eeg-datasets)
+- [data-unicorn-bci-core-8-examples](https://github.com/gtec-neurotechnology/data-unicorn-bci-core-8-examples)
 
 ## Games
 
